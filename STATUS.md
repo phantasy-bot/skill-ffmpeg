@@ -14,6 +14,6 @@ This repo now receives a true source payload from the Phantasy monorepo. Keep re
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/skill-ffmpeg.git skills/ffmpeg
+phantasy extensions install skill ffmpeg
 ```
 
