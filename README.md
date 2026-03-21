@@ -2,6 +2,7 @@
 
 FFmpeg — Audio/video conversion, streaming, and manipulation.
 
+Package: `@phantasy/skill-ffmpeg`
 Type: `skill`
 Workspace: `site`
 Extension kind: `behavior`
@@ -11,7 +12,7 @@ Phase: `source-extracted`
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/skill-ffmpeg.git skills/ffmpeg
+phantasy extensions install skill ffmpeg
 ```
 
 ## Status
