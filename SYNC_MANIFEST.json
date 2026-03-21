@@ -2,5 +2,6 @@
   "slug": "skill-ffmpeg",
   "kind": "skill",
   "repoUrl": "https://github.com/phantasy-bot/skill-ffmpeg",
-  "phase": "source-extracted"
+  "phase": "source-extracted",
+  "packageName": "@phantasy/skill-ffmpeg"
 }
